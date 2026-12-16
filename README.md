@@ -7,4 +7,8 @@
   
 remake again soon because I'm lazyy
 
-I love my partner :-33
+<img width="720" height="379" alt="28865" src="https://github.com/user-attachments/assets/0a2f5fe2-80ec-4add-8762-2d8c09b9eb59" />
+
+"youre beautiful, wonderful, incredible. I love you so"/dir
+
+<img width="649" height="552" alt="28869" src="https://github.com/user-attachments/assets/0e511388-bed1-497d-8ceb-7b4a40aa36b7" />
