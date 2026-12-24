@@ -6,5 +6,6 @@ I'll remake my profile when I can.
 
 <a href="https://colormytree.me/2026/01KB9QX7011ME006SQDWH9BF2D"> color mi tree plsss</a> color NOWWW
 
+<img width="400" alt="29498" src="https://github.com/user-attachments/assets/5aa97ca1-e053-4664-92bb-8fac2f0aad2a" />
 
-<img width="1296" height="1214" alt="28481" src="https://github.com/user-attachments/assets/763b50b8-cabe-472a-8437-2d7c44db46af" />
+ho ho ho merry christmas everyjackpots!! 
