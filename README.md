@@ -19,15 +19,16 @@
 
    ㅤㅤㅤㅤ
   
-<a href="https://jackpot.atabook.org/" target="_blank">
+<a href="https://jackpot.atabook.org/" >
    <img <img width="100" alt="29955" src="https://github.com/user-attachments/assets/bd2e23d0-f3e4-460d-bd27-2e7efe4fe781" />
-</a> ㅤ ㅤ <a href="https://fluffle.cc/chance" target="_blank">
+</a> ㅤ ㅤ <a href="https://fluffle.cc/chance" >
    <img <img width="100"  alt="29956" src="https://github.com/user-attachments/assets/496437e3-3003-40c9-9a9d-dfaa6e7f0a6e" />
 </a>
  
- $\color{#A16C76}\textsf{ ART BY MY BIG BROTHER!! :-) ↓ㅤ}
+ $\color{#A16C76}\textsf{ ART BY MY BIG BROTHER!! ↓ㅤ}
  
 
-ㅤ ㅤ ㅤㅤ
-<img align="center" width="100" alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" />
+<a href="https://github.com/dr-vanta" >ㅤ ㅤ ㅤㅤ
+   <img width="100" alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" />
+</a>
 ㅤㅤㅤㅤ
