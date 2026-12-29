@@ -1,11 +1,22 @@
-<div align="center">
+<img align="left" width="300" src="https://github.com/user-attachments/assets/c5b79989-830e-493b-950b-5b3b5b5712a3" />
+ㅤㅤ
+ㅤㅤㅤㅤㅤㅤ
+ㅤ
+ㅤ
+ㅤ ㅤ 
+ㅤㅤㅤㅤ
 
-I'll remake my profile when I can. 
+ ㅤㅤㅤㅤ  text text text text text text
+ 
+ ㅤㅤㅤㅤ ㅤㅤㅤㅤ text text text text text text
+ 
+ㅤㅤ ㅤ text text text text
 
-![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=ffffff&labelColor=ffffff)
+ ㅤ text text text text text
+ 
+ㅤ ㅤ ㅤㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=E1DECF&labelColor=F0F2E5)
 
-<a href="https://colormytree.me/2026/01KB9QX7011ME006SQDWH9BF2D"> colortree</a> <- THANK U GUYS SO MUCH FOR THE WONDERFUL WISHES
-it really means a lot and I appreciate every single one who wished the greatest on me :-) have a wonderful christmas to all of you 🤍 always look forward to the positive stuff and let the negativity aside! 
-<img width="400" alt="29498" src="https://github.com/user-attachments/assets/5aa97ca1-e053-4664-92bb-8fac2f0aad2a" />
 
-ho ho ho merry christmas everyjackpots!! 
+ㅤㅤㅤㅤㅤ
+ㅤ ㅤ ㅤㅤ
+   ㅤㅤㅤㅤㅤ
