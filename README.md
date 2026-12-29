@@ -6,17 +6,28 @@
 ㅤ ㅤ 
 ㅤㅤㅤㅤ
 
- ㅤㅤㅤㅤ  text text text text text text
+ ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{text text text text text text}$
  
- ㅤㅤㅤㅤ ㅤㅤㅤㅤ text text text text text text
+ ㅤㅤㅤㅤ ㅤㅤㅤㅤ $\color{#E1DECF}\textsf{text text text text text text}$
  
-ㅤㅤ ㅤ text text text text
+ㅤㅤ ㅤ $\color{#D3BCB4}\textsf{text text text text}$
 
- ㅤ text text text text text
+ ㅤ $\color{#B47C87}\textsf{text text text text text}$
  
-ㅤ ㅤ ㅤㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=E1DECF&labelColor=F0F2E5)
+ㅤ ㅤ ㅤㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=A16C76&labelColor=D3BCB4)
 
 
-ㅤㅤㅤㅤㅤ
+   ㅤㅤㅤㅤ
+  
+<a href="https://jackpot.atabook.org/" target="_blank">
+   <img <img width="100" alt="29955" src="https://github.com/user-attachments/assets/bd2e23d0-f3e4-460d-bd27-2e7efe4fe781" />
+</a> ㅤ ㅤ <a href="https://fluffle.cc/chance" target="_blank">
+   <img <img width="100"  alt="29956" src="https://github.com/user-attachments/assets/496437e3-3003-40c9-9a9d-dfaa6e7f0a6e" />
+</a>
+ 
+ $\color{#A16C76}\textsf{ ART BY MY BIG BROTHER!! :-) ↓ㅤ}
+ 
+
 ㅤ ㅤ ㅤㅤ
-   ㅤㅤㅤㅤㅤ
+<img align="center" width="100" alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" />
+ㅤㅤㅤㅤ
