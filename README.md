@@ -12,7 +12,7 @@
  
 ㅤㅤ ㅤ ㅤ $\color{#E1DECF}\textsf{  ֪֪֪  ᰨᰍ゛ㅤ sp /}$ $\color{#D3BCB4}\textsf{so}$ $\color{#B47C87}\textsf{748 7w6 ᵔᣟ݂ ܸ 𓈒ּ }$
 
- ㅤ $\color{#B47C87}\textsf{bmf whenever!}$ $\color{#A16C76}\textsf{I'm nice}$ <img width="20" alt="29986" src="https://github.com/user-attachments/assets/eca0b5aa-d35b-4d48-9104-811d34e073b4" /> 
+ ㅤ $\color{#E1DECF}\textsf{bmf} $\color{#B47C87}\textsf{bmfwhenever!}$ $\color{#A16C76}\textsf{I'm nice}$ <img width="20" alt="29986" src="https://github.com/user-attachments/assets/eca0b5aa-d35b-4d48-9104-811d34e073b4" /> 
 
  
 ㅤ ㅤ ㅤㅤ ㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=A16C76&labelColor=D3BCB4)
@@ -23,7 +23,7 @@
 
  
 
-$\color{#A16C76}\textsf{ ART BY MY BIG BROTHER!!}$
+$\color{#E1DECF}\textsf{ ART BY}$ $\color{#D3BCB4}\textsf{ MY BIG}$ $\color{#B47C87}\textsf{BROTHER!!}$
 
 ㅤㅤㅤㅤ
 ㅤ ㅤ[<img alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" width="100">](https://github.com/dr-vanta)
