@@ -8,7 +8,7 @@
 
  <img width="25" alt="29987" src="https://github.com/user-attachments/assets/81976bea-d7a7-4f6e-9a44-0a1c87c0e69e" />  $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ᵒᵘ}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
  
- ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{୨   ͡  he /}$  $\color{#E1DECF}\textsf{they}$ $\color{#D3BCB4}\textsf{ ꒰𓏼´ ‎ `𓏼 ྀིᥩ c+h}$ $\color{#B47C87}\textsf{freely!}$
+  $\color{#F0F2E5}\textsf{୨   ͡  he /}$  $\color{#E1DECF}\textsf{they}$ $\color{#D3BCB4}\textsf{ ꒰𓏼´ ‎ `𓏼 ྀིᥩ c+h}$ $\color{#B47C87}\textsf{freely!}$
  
 ㅤㅤ ㅤ $\color{#E1DECF}\textsf{  ֪֪֪  ᰨᰍ゛ㅤ sp /}$ $\color{#D3BCB4}\textsf{so}$ $\color{#B47C87}\textsf{748 7w6 ᵔᣟ݂ ܸ 𓈒ּ }$
 
