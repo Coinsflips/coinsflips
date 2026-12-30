@@ -15,19 +15,15 @@
  ㅤ $\color{#B47C87}\textsf{bmf whenever!}$ $\color{#A16C76}\textsf{I'm nice}$ <img width="20" alt="29986" src="https://github.com/user-attachments/assets/eca0b5aa-d35b-4d48-9104-811d34e073b4" /> 
 
  
-ㅤ ㅤ ㅤㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=A16C76&labelColor=D3BCB4)
-
-
+ㅤ ㅤ ㅤㅤ ㅤ![chance](https://hits.sh/github.com/Gamblersi.svg?label=♤+JACKPOTS&extraCount=2&color=A16C76&labelColor=D3BCB4)
    ㅤㅤㅤㅤ
   
-<a href="https://jackpot.atabook.org/" >
-   <img <img width="100" alt="29955" src="https://github.com/user-attachments/assets/bd2e23d0-f3e4-460d-bd27-2e7efe4fe781" />
-</a> ㅤ ㅤ <a href="https://fluffle.cc/chance" >
-   <img <img width="100"  alt="29956" src="https://github.com/user-attachments/assets/496437e3-3003-40c9-9a9d-dfaa6e7f0a6e" />
-</a>
+ㅤ ㅤ  [<img width="100" alt="29955" src="https://github.com/user-attachments/assets/bd2e23d0-f3e4-460d-bd27-2e7efe4fe781" wdith="100">](https://jackpot.atabook.org/) ㅤ ㅤ[<img width="100"  alt="29956" src="https://github.com/user-attachments/assets/496437e3-3003-40c9-9a9d-dfaa6e7f0a6e" width="100">](https://fluffle.cc/chance)
+
+
  
 
 $\color{#A16C76}\textsf{ ART BY MY BIG BROTHER!!}$
 
 ㅤㅤㅤㅤ
-[<img alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" width="100">](https://github.com/dr-vanta)
+ㅤ ㅤ[<img alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" width="100">](https://github.com/dr-vanta)
