@@ -6,8 +6,7 @@
 ㅤ ㅤ 
 ㅤㅤㅤㅤ
 
- <img width="20" alt="29981" src="https://github.com/user-attachments/assets/4479e76f-e2ab-4892-91c2-a58971dbfe3c" />
-ㅤㅤ $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ou}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
+ <img width="20" alt="29981" src="https://github.com/user-attachments/assets/4479e76f-e2ab-4892-91c2-a58971dbfe3c" />  $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ou}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
  
  ㅤㅤㅤㅤ ㅤㅤㅤㅤ $\color{#E1DECF}\textsf{text text text text text text}$
  
