@@ -27,3 +27,13 @@ $\color{#E1DECF}\textsf{ ⠀ׁ⑅ ݂ . ART BY}$ $\color{#D3BCB4}\textsf{ MY BIG}
 
 ㅤㅤㅤㅤ
 ㅤ ㅤ[<img alt="29958" src="https://github.com/user-attachments/assets/41e73862-0205-425d-ab70-00da1d97ab3a" width="100">](https://github.com/dr-vanta)
+
+
+<div align="center"> 
+
+<details closed>
+  <summary><img width="200" alt="29988" src="https://github.com/user-attachments/assets/2f063870-2e52-43cc-9598-66bef279c12f" />
+</summary>
+   <a href="https://github.com/casinotown"> casinotown </a> , <a href="https://github.com/pt-walk-of-fame"> pt-walk-of-fame </a> , <a href="https://github.com/pt-icon"> pt-icon </a> , <a href="https://github.com/pt-of-awesomeness"> pt-of-awesomeness </a> , <a href="https://github.com/pt-nominations"> pt-nominations </a> , <a href="https://github.com/pt-hall-of-media"> pt-hall-of-media </a> , <a href="https://github.com/ponytown-nominations"> ponytown-nominations </a> , <a href="https://github.com/title-town"> title-town </a> , <a href="https://github.com/fans-town"> fans-town </a> , <a href="https://github.com/ponychievements"> ponychievements </a> , <a href="https://github.com/charactersofpt"> charactersofpt </a> , <a href="https://github.com/FOLKTOWN"> FOLKTOWN </a> , 
+<a href="https://github.com/pt-fashion"> pt-fashion </a> , <a href="https://github.com/style-town"> style-town </a> , <a href="https://github.com/pt-loveforfictional"> pt-loveforfictional </a> , <a href="https://github.com/ship-town"> ship-town </a> , <a href="https://github.com/cosplaytown"> cosplaytown </a> , <a href="https://github.com/pt-heavyfictkin"> heavyfictkin </a> , <a href="https://github.com/Ponytowns-rewards"> ponytowns-rewards </a> , <a href="https://github.com/choco-town"> choco-town </a> , <a href="https://github.com/music-town"> music-town </a> , <a href="https://github.com/kaotown"> kaotown </a>
+</details>
