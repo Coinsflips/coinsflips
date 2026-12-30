@@ -6,7 +6,7 @@
 ㅤ ㅤ 
 ㅤㅤㅤㅤ
 
- ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{text text text text text text}$
+ ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{greetings! call me chance out clover}$
  
  ㅤㅤㅤㅤ ㅤㅤㅤㅤ $\color{#E1DECF}\textsf{text text text text text text}$
  
