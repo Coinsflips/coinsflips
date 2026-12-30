@@ -6,7 +6,7 @@
 ㅤ ㅤ 
 ㅤㅤㅤㅤ
 
- ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{greetings! call me chance out clover}$
+ ㅤㅤㅤㅤ  $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ou}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
  
  ㅤㅤㅤㅤ ㅤㅤㅤㅤ $\color{#E1DECF}\textsf{text text text text text text}$
  
