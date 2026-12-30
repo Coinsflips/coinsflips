@@ -6,11 +6,11 @@
 ㅤ ㅤ 
 ㅤㅤㅤㅤ
 
- <img width="25" alt="29987" src="https://github.com/user-attachments/assets/81976bea-d7a7-4f6e-9a44-0a1c87c0e69e" />  $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ou}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
+ <img width="25" alt="29987" src="https://github.com/user-attachments/assets/81976bea-d7a7-4f6e-9a44-0a1c87c0e69e" />  $\color{#F0F2E5}\textsf{ ͜͜ ୨᭪݃ howdy! call me}$ $\color{#E1DECF}\textsf{chance}$ $\color{#D3BCB4}\textsf{ᵒᵘ}$ $\color{#B47C87}\textsf{casino ₎₎  ۫  ݂}$
  
- ㅤㅤㅤㅤ ㅤㅤ $\color{#F0F2E5}\textsf{୨   ͡ he /}$  $\color{#E1DECF}\textsf{they}$ $\color{#D3BCB4}\textsf{ ꒰𓏼´ ‎ `𓏼 ྀིᥩ c+h}$ $\color{#B47C87}\textsf{freely!}$
+ ㅤㅤㅤㅤ ㅤㅤ $\color{#F0F2E5}\textsf{୨   ͡  he /}$  $\color{#E1DECF}\textsf{they}$ $\color{#D3BCB4}\textsf{ ꒰𓏼´ ‎ `𓏼 ྀིᥩ c+h}$ $\color{#B47C87}\textsf{freely!}$
  
-ㅤㅤ ㅤ $\color{#E1DECF}\textsf{sp /}$ $\color{#D3BCB4}\textsf{so}$ $\color{#B47C87}\textsf{748 7w6 }$
+ㅤㅤ ㅤ $\color{#E1DECF}\textsf{  ֪֪֪ ㅤ𓎐 sp /}$ $\color{#D3BCB4}\textsf{so}$ $\color{#B47C87}\textsf{748 7w6 ᵔᣟ݂ ܸ 𓈒ּ }$
 
  ㅤ $\color{#B47C87}\textsf{bmf whenever!}$ $\color{#A16C76}\textsf{I'm nice}$ <img width="20" alt="29986" src="https://github.com/user-attachments/assets/eca0b5aa-d35b-4d48-9104-811d34e073b4" /> 
 
