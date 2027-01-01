@@ -1,3 +1,7 @@
+ㅤ[I'm a fat chud and I like gambling](https://github.com/the-nominator)
+ 
+
+
 <img align="left" width="390" src="https://github.com/user-attachments/assets/c5b79989-830e-493b-950b-5b3b5b5712a3" />
 ㅤㅤ
 ㅤㅤㅤㅤㅤㅤ
